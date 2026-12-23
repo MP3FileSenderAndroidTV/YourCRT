@@ -4,7 +4,7 @@
 
 [Polski](README_pl-PL.md) | [Русский](README_ru-RU.md)
 
-**YourCRT** is a native YouTube client specifically designed for the **Sony Ericsson Xperia X10 Mini (E10i/E10a)** running **stock Android 1.6 (Donut)**. 
+**YourCRT** is a native YouTube client specifically designed for the **SEMC Sony Ericsson Xperia X10 Mini (E10i/E10a)** running **stock Android 1.6 (Donut)**. 
 
 No **custom ROMs**, **no kernels**—just **pure**, functional legacy hardware support for the "Robyn."
 
@@ -28,9 +28,9 @@ Hardcoded Playback: Forced **144p/240p streams** (itag 17/36) to ensure the **60
 
 # Deployment & Development
 
-Lead Dev Device: **Xiaomi 22126RN91Y (Redmi 12C)**.
+Lead Dev Device: **Sony Mobile E6653 (Xperia Z5)**.
 
-Build Toolchain: **MT Manager** (Smali/DEX surgery).
+Build Toolchain: **AndroidIDE** (Smali/DEX surgery).
 
 Base: Gutted code of **notPipe**. All **scrapers (Invidious, YT2009, S60Tube, etc.)** and download logic have been removed for a lean, stable, and "handmade" build.
 
@@ -48,4 +48,4 @@ Gohoski: made the [notPipe](https://github.com/gohoski/notPipe) project which I'
 Lyano Community: made the [Market Reborn](https://market.lyano.ovh) app store.
 
 NNJSON: some code uses NNJSON code but I don't fucking know what.
-# _**Hand-crafted for the Robyn community on a Redmi 12C.**_
+# _**Hand-crafted for the Robyn community on a Xperia Z5.**_
